@@ -1,0 +1,1 @@
+This page contains instructions on how to run the iCub peripersonal space representation (using this [repository](https://github.com/robotology/peripersonal-space)) jointly with relevant WYSIWYD modules. 
