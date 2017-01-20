@@ -28,7 +28,7 @@ This page contains instructions on how to run the iCub peripersonal space repres
         - [PPS_modulation_iCub.xml](https://github.com/robotology/wysiwyd/blob/devel/main/app/ppsModulation/PPS_modulation_iCub.xml)  
 
 - How to run:
-	- Run all modules beside `reaching-planner`, `reaching-supervisor` and `react-controller` in scripted application. Remember running the `iCub_SIM` first for simulation case.
+	- Run all modules in scripted application. Remember running the `iCub_SIM` first for simulation case.
 	- Connect all modules.
 	- In order to see the effect of **PPS**: 
 		- Using *opcPopulater* for *virtual objects*. Open a terminal and connect to *opcPopulater*:
