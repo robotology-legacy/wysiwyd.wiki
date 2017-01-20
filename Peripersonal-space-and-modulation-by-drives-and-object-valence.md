@@ -2,11 +2,11 @@ This page contains instructions on how to run the iCub peripersonal space repres
 
 ## Dependencies
 - [YARP](https://github.com/robotology/yarp)
-- [iCub](https://github.com/robotology/icub-main)
 - [icub-contrib-common](https://github.com/robotology/icub-contrib-common)
-- [CalibCameras](https://github.com/robotology/icub-main/blob/master/app/cameraCalibration/scripts/stereoCalib.xml.template)
-- [iCubStartup](https://github.com/robotology/icub-main/tree/master/app/iCubStartup/scripts) (need `iKinCartesianController`, `iKinCartesianSolver`,  `iKinGazeCtrl`, `wholebodyDynamics`, `gravityCompensator`)
-- [Skin_Gui_All](https://github.com/robotology/icub-main/blob/master/app/skinGui/scripts/skinGuiAll.xml.template) - in fact, the demo operates on hand and forearms only.
+- [iCub](https://github.com/robotology/icub-main)
+    - [CalibCameras](https://github.com/robotology/icub-main/blob/master/app/cameraCalibration/scripts/stereoCalib.xml.template)
+    - [iCubStartup](https://github.com/robotology/icub-main/tree/master/app/iCubStartup/scripts) (need `iKinCartesianController`, `iKinCartesianSolver`,  `iKinGazeCtrl`, `wholebodyDynamics`, `gravityCompensator`)
+    - [Skin_Gui_All](https://github.com/robotology/icub-main/blob/master/app/skinGui/scripts/skinGuiAll.xml.template) - in fact, the demo operates on hand and forearms only.
 - [reactController](https://github.com/robotology/react-control) 
 - [reaching-planner](https://github.com/robotology-playground/reaching-planner)
 - [objectsPropertiesCollector](http://wiki.icub.org/brain/group__objectsPropertiesCollector.html) (OPC): to store all objects information.
