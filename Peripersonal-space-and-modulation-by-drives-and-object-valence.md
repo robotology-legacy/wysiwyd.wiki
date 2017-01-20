@@ -19,13 +19,14 @@ This page contains instructions on how to run the iCub peripersonal space repres
 
 ## How to run:
 - In simulation:
-	- [PPS_modulation_icubSim.xml](https://github.com/robotology/wysiwyd/blob/devel/main/app/ppsModulation/PPS_modulation_icubSim.xml)
-- In robot:
-        - [CalibCameras](https://github.com/robotology/icub-main/blob/master/app/cameraCalibration/scripts/stereoCalib.xml.template): needed for real robot
-        - [iCubStartup](https://github.com/robotology/icub-main/tree/master/app/iCubStartup/scripts) (need `iKinCartesianController`, `iKinCartesianSolver`,  `iKinGazeCtrl`, `wholebodyDynamics`, `gravityCompensator`)
-        - [Skin_Gui_All](https://github.com/robotology/icub-main/blob/master/app/skinGui/scripts/skinGuiAll.xml.template) - in fact, the demo operates on hand and forearms only.
-        - [WYSIWYD_IIT_Y3.xml](https://github.com/robotology/wysiwyd/blob/devel/main/app/demos/scripts/wysiwyd-iit-Y3.xml)
-        - [PPS_modulation_iCub.xml](https://github.com/robotology/wysiwyd/blob/devel/main/app/ppsModulation/PPS_modulation_iCub.xml)
+	- [PPS_modulation_icubSim.xml](https://github.com/robotology/wysiwyd/blob/devel/main/app/ppsModulation/PPS_modulation_icubSim.xml)  
+- In robot:  
+        - [CalibCameras](https://github.com/robotology/icub-main/blob/master/app/cameraCalibration/scripts/stereoCalib.xml.template): needed for real robot  
+        - [iCubStartup](https://github.com/robotology/icub-main/tree/master/app/iCubStartup/scripts) (need `iKinCartesianController`, `iKinCartesianSolver`,  `iKinGazeCtrl`, `wholebodyDynamics`, `gravityCompensator`)  
+        - [Skin_Gui_All](https://github.com/robotology/icub-main/blob/master/app/skinGui/scripts/skinGuiAll.xml.template) - in fact, the demo operates on hand and forearms only.  
+        - [WYSIWYD_IIT_Y3.xml](https://github.com/robotology/wysiwyd/blob/devel/main/app/demos/scripts/wysiwyd-iit-Y3.xml)  
+        - [PPS_modulation_iCub.xml](https://github.com/robotology/wysiwyd/blob/devel/main/app/ppsModulation/PPS_modulation_iCub.xml)  
+
 - How to run:
 	- Run all modules beside `reaching-planner`, `reaching-supervisor` and `react-controller` in scripted application. Remember running the `iCub_SIM` first for simulation case.
 	- Connect all modules.
