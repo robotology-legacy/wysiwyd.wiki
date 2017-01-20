@@ -4,11 +4,9 @@ This page contains instructions on how to run the iCub peripersonal space repres
 - [YARP](https://github.com/robotology/yarp)
 - [icub-contrib-common](https://github.com/robotology/icub-contrib-common)
 - [iCub](https://github.com/robotology/icub-main)
-    - [CalibCameras](https://github.com/robotology/icub-main/blob/master/app/cameraCalibration/scripts/stereoCalib.xml.template)
+    - [CalibCameras](https://github.com/robotology/icub-main/blob/master/app/cameraCalibration/scripts/stereoCalib.xml.template): needed for real robot
     - [iCubStartup](https://github.com/robotology/icub-main/tree/master/app/iCubStartup/scripts) (need `iKinCartesianController`, `iKinCartesianSolver`,  `iKinGazeCtrl`, `wholebodyDynamics`, `gravityCompensator`)
     - [Skin_Gui_All](https://github.com/robotology/icub-main/blob/master/app/skinGui/scripts/skinGuiAll.xml.template) - in fact, the demo operates on hand and forearms only.
-- [reactController](https://github.com/robotology/react-control) 
-- [reaching-planner](https://github.com/robotology-playground/reaching-planner)
 - [objectsPropertiesCollector](http://wiki.icub.org/brain/group__objectsPropertiesCollector.html) (OPC): to store all objects information.
 - [WYSIWYD](https://github.com/robotology/wysiwyd): optional for running with PPS. In particular, the following modules are required:
 	- *opcPopulater*: to create fake objects in OPC
@@ -18,6 +16,9 @@ This page contains instructions on how to run the iCub peripersonal space repres
 	- *behaviorManager*
 	- *kinectServer*
 	- *referenceFrameHandler*
+- Other modules: needed for robot actions as `reaching with avoidance`
+    - [reactController](https://github.com/robotology/react-control) 
+    - [reaching-planner](https://github.com/robotology-playground/reaching-planner)
 
 ## How to run:
 - In simulation:
