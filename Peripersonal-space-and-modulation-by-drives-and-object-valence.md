@@ -16,7 +16,7 @@ This page contains instructions on how to run the iCub peripersonal space repres
 
 ## How to run:
 - In simulation:
-	- For **reaching with avoidance**: [planner_reactCtrl_PPS_localhost.xml](https://github.com/robotology-playground/reaching-planner/blob/devel/app/script/planner_reactCtrl_PPS_localhost.xml)
+	- For **PPS modulation**: [planner_reactCtrl_PPS_localhost.xml](https://github.com/robotology-playground/reaching-planner/blob/devel/app/script/planner_reactCtrl_PPS_localhost.xml)
 - How to run:
 	- Run all modules beside `reaching-planner`, `reaching-supervisor` and `react-controller` in scripted application. Remember running the `iCub_SIM` first for simulation case.
 	- Connect all modules.
