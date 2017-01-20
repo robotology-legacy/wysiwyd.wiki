@@ -1,0 +1,1 @@
+This page is the central hub of documentation related to the software modules of the WYSIWYD project (http://wysiwyd.upf.edu/).
