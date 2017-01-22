@@ -17,7 +17,7 @@ This page contains instructions on how to run the iCub peripersonal space repres
     - [reactController](https://github.com/robotology/react-control) 
     - [reaching-planner](https://github.com/robotology-playground/reaching-planner)
 
-## How to run:
+## Applications:
 - In simulation:
 	- [PPS_modulation_icubSim.xml](https://github.com/robotology/wysiwyd/blob/devel/main/app/ppsModulation/PPS_modulation_icubSim.xml)  
 - In robot:  
