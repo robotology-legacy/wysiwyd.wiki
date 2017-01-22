@@ -48,17 +48,11 @@ This page contains instructions on how to run the iCub peripersonal space repres
 		- Or Using `Kinect` to obtain the humans' hands as objects, this requires **kinectServer** and **referenceFrameHandler** from **WYSIWYD**. It is necessary to calibrate the Kinect wrt the icub's vision system. It can be done as following:
 			
 			```
-			1) Delete all but the first line in **frames.ini**;
-			
-			2) Start *referenceFrameHandler* and *agentDetector*;
-			
-			3) Put one object on the table (and only one!), which needs to be visible to both the iCub and the Kinect. Make sure *iol2opc* runs nicely and reports the proper coordinates in iCubGui;
-			
-			4) Left click on the depth image where the object is;
-			
-			5) Move the object and repeat 4); do this at least 3 times;
-			
-			6) Right click on the depth image to saves the calibration;
-			
+			1) Delete all but the first line in **frames.ini**;  			
+			2) Start *referenceFrameHandler* and *agentDetector*;  
+			3) Put one object on the table (and only one!), which needs to be visible to both the iCub and the Kinect. Make sure *iol2opc* runs nicely and reports the proper coordinates in iCubGui;  			
+			4) Left click on the depth image where the object is;  			
+			5) Move the object and repeat 4); do this at least 3 times;  			
+			6) Right click on the depth image to saves the calibration;  			
 			7) Check the referenceFrameHandler.ini and restart agentDetector. 
 			```
