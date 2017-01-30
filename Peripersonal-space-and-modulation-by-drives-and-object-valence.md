@@ -6,14 +6,14 @@ This page contains instructions on how to run the iCub peripersonal space repres
 - [iCub](https://github.com/robotology/icub-main)
 - [objectsPropertiesCollector](http://wiki.icub.org/brain/group__objectsPropertiesCollector.html) (OPC): to store all objects information.
 - [WYSIWYD](https://github.com/robotology/wysiwyd): optional for running with PPS. In particular, the following modules are required:
-	- *opcPopulater*: to create fake objects in OPC
-	- *sensationManager*
-	- *homeostasis*
-	- *allostaticController*
-	- *behaviorManager*
-	- *kinectServer*
-	- *referenceFrameHandler*  
-        - *agentDetector*
+    - *opcPopulater*: to create fake objects in OPC  
+    - *sensationManager*  
+    - *homeostasis*
+    - *allostaticController*
+    - *behaviorManager*
+    - *kinectServer*
+    - *referenceFrameHandler*  
+    - *agentDetector*
 - Other modules: needed for robot actions as `reaching with avoidance`
     - [reactController](https://github.com/robotology/react-control) 
     - [reaching-planner](https://github.com/robotology-playground/reaching-planner)
