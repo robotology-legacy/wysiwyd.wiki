@@ -13,6 +13,7 @@ This page contains instructions on how to run the iCub peripersonal space repres
 	- *behaviorManager*
 	- *kinectServer*
 	- *referenceFrameHandler*
+        - *agentDetector*
 - Other modules: needed for robot actions as `reaching with avoidance`
     - [reactController](https://github.com/robotology/react-control) 
     - [reaching-planner](https://github.com/robotology-playground/reaching-planner)
